@@ -1,5 +1,47 @@
 [
   {
+    "series": "AI Coding",
+    "title": "Automating Workflows With Claude Cowork",
+    "subtitle": "How to use Cowork’s overlooked features to automate the boring work",
+    "url": "https://www.aitidbits.ai/p/automating-workflows-with-claude",
+    "date": "April 2026"
+  },
+  {
+    "series": "AI Coding",
+    "title": "Getting the most out of Claude Code",
+    "subtitle": "How to successfully on board Claude as a new engineer on your team",
+    "url": "https://www.aitidbits.ai/p/claude-code-best-practices",
+    "date": "December 2025"
+  },
+  {
+    "series": "AI Coding",
+    "title": "The Rise of Cloud Coding Agents",
+    "subtitle": "What it’s actually like to work with today’s leading agents such as Devin, Codex, and Cursor",
+    "url": "https://www.aitidbits.ai/p/cloud-coding-agents",
+    "date": "September 2025"
+  },
+  {
+    "series": "AI Coding",
+    "title": "DeepWiki: Understand Any Codebase",
+    "subtitle": "Eight ways I use DeepWiki to speed up real coding work",
+    "url": "https://www.aitidbits.ai/p/deepwiki",
+    "date": "August 2025"
+  },
+  {
+    "series": "Sahar's 2¢",
+    "title": "Google I/O '25 - Research to reality",
+    "subtitle": "How Google is finally taking the lead on AI",
+    "url": "https://www.aitidbits.ai/p/google-io-25",
+    "date": "May 2025"
+  },
+  {
+    "series": "AI Coding",
+    "title": "Sahar’s Coding with AI guide",
+    "subtitle": "How to treat your AI coding agent (Cursor/Windsurf/Cline) as a human pair programmer and yield the best results",
+    "url": "https://www.aitidbits.ai/p/sahar-ai-coding",
+    "date": "April 2025"
+  },
+  {
     "series": "Sahar's 2¢",
     "title": "When machines learn to speak",
     "subtitle": "One API call from human-like AI conversation: the profound shift from typing to talking and what it means for human interaction",
@@ -7,60 +49,52 @@
     "date": "March 2025"
   },
   {
-    "series": "Sahar's 2¢",
-    "title": "The future of Internet Search in the era of LLMs",
-    "subtitle": "How OpenAI's GPTBot and Google's new generative-AI-infused Search will redefine how we seek information and shop online",
-    "url": "https://www.aitidbits.ai/p/future-of-internet-search",
-    "date": "August 2023"
-  },
-  {
-    "series": "Agentic Internet",
+    "series": "AI Agents",
     "title": "Rewiring the Internet: Commerce in the Age of AI Agents",
     "subtitle": "How commerce, payments, and marketing should evolve for an agent-mediated internet",
     "url": "https://www.aitidbits.ai/p/ai-agents-commerce",
     "date": "January 2025"
   },
   {
-    "series": "Agentic Internet",
-    "title": "AI Agents Web Infrastructure",
-    "subtitle": "The infrastructure required to power the agentic AI era",
+    "series": "AI Agents",
+    "title": "The Great Web Rebuild: Infrastructure for the AI Agent era",
+    "subtitle": "The evolution of core internet components in an agent-driven web and the new opportunities it creates for startup founders",
     "url": "https://www.aitidbits.ai/p/ai-agents-web-infrastructure",
     "date": "December 2024"
   },
   {
-    "series": "Agentic Internet",
-    "title": "Agent Responsive Design",
-    "subtitle": "Designing for AI agents in the age of agentic internet",
-    "url": "https://www.aitidbits.ai/p/agent-responsive-design",
-    "date": "November 2024"
-  },
-  {
-    "series": "AI Coding",
-    "title": "Open Source Agents",
-    "subtitle": "The open-source toolkit for AI Agents builders",
+    "series": "AI Agents",
+    "title": "The Open-Source Toolkit for Building AI Agents",
+    "subtitle": "Curated frameworks, tools, and libraries every developer needs to build functional and efficient AI agents",
     "url": "https://www.aitidbits.ai/p/open-source-agents",
     "date": "November 2024"
   },
   {
-    "series": "AI Coding",
-    "title": "Cloud Coding Agents",
-    "subtitle": "Building coding agents in the cloud",
-    "url": "https://www.aitidbits.ai/p/cloud-coding-agents",
-    "date": "September 2024"
+    "series": "AI Agents",
+    "title": "Agent-Responsive Design: Rethinking the web for an agentic future",
+    "subtitle": "How AI agents will give birth to a new internet",
+    "url": "https://www.aitidbits.ai/p/agent-responsive-design",
+    "date": "November 2024"
   },
   {
-    "series": "AI Coding",
-    "title": "DeepWiki",
-    "subtitle": "Deep dive into wiki-based knowledge systems for AI",
-    "url": "https://www.aitidbits.ai/p/deepwiki",
-    "date": "August 2024"
+    "series": "AI Builders Series",
+    "title": "12 techniques to reduce your LLM API bill and launch blazingly fast products",
+    "subtitle": "Reducing your LLM API bill and latency by order of magnitude through research-backed and hard-learned lessons",
+    "url": "https://www.aitidbits.ai/p/reduce-llm-latency-and-cost",
+    "date": "January 2024"
   },
   {
-    "series": "AI Coding",
-    "title": "Sahar AI Coding",
-    "subtitle": "My journey and thoughts on AI-powered coding",
-    "url": "https://www.aitidbits.ai/p/sahar-ai-coding",
-    "date": "April 2024"
+    "series": "Sahar's 2¢",
+    "title": "2023 Most Impactful Generative AI Papers",
+    "subtitle": "The papers that shaped AI research and industry in 2023 and beyond, from Meta's LLaMA to Stanford's ControlNet and Microsoft Orca",
+    "url": "https://www.aitidbits.ai/p/2023-impactful-papers",
+    "date": "January 2024"
+  },
+  {
+    "series": "Sahar's 2¢",
+    "title": "The future of Internet Search in the era of LLMs",
+    "subtitle": "How OpenAI's GPTBot and Google's new generative-AI-infused Search will redefine how we seek information and shop online",
+    "url": "https://www.aitidbits.ai/p/future-of-internet-search",
+    "date": "August 2023"
   }
 ]
-
