@@ -1,6 +1,11 @@
 [
   {
     "owner": "saharmor",
+    "repo": "artifact-driven-development",
+    "thumbnailOverride": "images/thumbs/artifact-driven-development.png"
+  },
+  {
+    "owner": "saharmor",
     "repo": "sidekick-dev-web",
     "thumbnailOverride": "images/thumbs/sidekick-dev-web.gif"
   },
