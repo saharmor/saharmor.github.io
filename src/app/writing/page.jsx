@@ -18,6 +18,7 @@ function formatArticleDate(mdy) {
   return new Intl.DateTimeFormat('en-US', {
     month: 'long',
     year: 'numeric',
+    timeZone: 'UTC',
   }).format(d);
 }
 
@@ -62,7 +63,7 @@ function parseMonthYearToUTCDate(monthYear) {
 function formatTidbitDate(monthYear) {
   const d = parseMonthYearToUTCDate(monthYear);
   if (!d) return monthYear;
-  return new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric' }).format(d);
+  return new Intl.DateTimeFormat('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(d);
 }
 
 function formatTidbitDateTimeAttr(monthYear) {
