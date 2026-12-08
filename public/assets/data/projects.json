@@ -1,5 +1,11 @@
 [
   {
+    "title": "Artifact-Driven Development",
+    "description": "A way to plan, review and ship software with a coding agent. The agent publishes a small web page, you and your team mark it, and it revises from your answers. Includes a demo you can try.",
+    "url": "https://claude.ai/artifact/XZBr2tcs4QutUFKnq1cX2A",
+    "thumbnail": "images/thumbs/artifact-driven-development.png"
+  },
+  {
     "title": "Sidekick Dev",
     "description": "Automatically generate high-quality markdown context files for AI coding agents like Claude, Cursor, and Gemini, Powered By DeepWiki",
     "url": "https://sidekickdev.com/?utm_source=saharmor.me",

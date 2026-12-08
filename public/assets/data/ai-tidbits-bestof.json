@@ -1,6 +1,13 @@
 [
   {
     "series": "AI Coding",
+    "title": "Artifact-Driven Development",
+    "subtitle": "How I use disposable interfaces to plan, review, and ship software with Claude Code",
+    "url": "https://www.aitidbits.ai/p/artifact-driven-development",
+    "date": "December 2026"
+  },
+  {
+    "series": "AI Coding",
     "title": "Automating Workflows With Claude Cowork",
     "subtitle": "How to use Cowork’s overlooked features to automate the boring work",
     "url": "https://www.aitidbits.ai/p/automating-workflows-with-claude",
