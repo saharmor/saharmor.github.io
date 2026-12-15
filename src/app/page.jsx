@@ -66,6 +66,13 @@ export default function Home() {
   </p>
 
   <p>
+  Lately I’m curious about how coding agents change the way we build software. My current answer is{" "}
+    <a href="https://artifactdriven.dev" target="_blank" rel="noopener noreferrer">
+      artifact-driven development
+    </a>.
+  </p>
+
+  <p>
   My life’s goal is to make AI a leveler: broadly accessible, widely distributed, and
   useful to individuals and small businesses.
   </p>
