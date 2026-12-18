@@ -1,5 +1,11 @@
 [
   {
+    "title": "Busy Beaver",
+    "description": "How I built a $50 desk pet that shows which agent is waiting on me, and how to build yours",
+    "url": "https://www.aitidbits.ai/p/busy-beaver",
+    "thumbnail": "images/thumbs/busy-beaver.gif"
+  },
+  {
     "title": "Artifact-Driven Development",
     "description": "A way to plan, review and ship software with a coding agent. The agent publishes a small web page, you and your team mark it, and it revises from your answers. Includes a demo you can try.",
     "url": "https://artifactdriven.dev",
