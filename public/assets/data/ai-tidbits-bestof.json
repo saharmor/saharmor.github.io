@@ -1,6 +1,13 @@
 [
   {
     "series": "AI Coding",
+    "title": "A Tamagotchi for My Coding Agents",
+    "subtitle": "How I built a $50 desk pet that shows which agent is waiting on me, and how to build yours",
+    "url": "https://www.aitidbits.ai/p/busy-beaver",
+    "date": "December 2026"
+  },
+  {
+    "series": "AI Coding",
     "title": "Artifact-Driven Development",
     "subtitle": "How I use disposable interfaces to plan, review, and ship software with Claude Code",
     "url": "https://www.aitidbits.ai/p/artifact-driven-development",
